@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="duskSky" x1="0" y1="0" x2="0" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070c1f" />
+      <stop offset="52%" stop-color="#131c42" />
+      <stop offset="100%" stop-color="#2a2d5a" />
+    </linearGradient>
+    <linearGradient id="poolWater" x1="0" y1="308" x2="0" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#163259" />
+      <stop offset="55%" stop-color="#0e2242" />
+      <stop offset="100%" stop-color="#071124" />
+    </linearGradient>
+    <linearGradient id="warmGlass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.92" />
+      <stop offset="60%" stop-color="#f59e0b" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#b45309" stop-opacity="0.52" />
+    </linearGradient>
+    <linearGradient id="warmReflect" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#071124" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="0.78" cy="0.24" r="0.28">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.36" />
+      <stop offset="100%" stop-color="#070c1f" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Twilight Sky -->
+  <rect width="800" height="312" fill="url(#duskSky)" />
+  <rect width="800" height="312" fill="url(#moonGlow)" />
+  <circle cx="624" cy="86" r="24" fill="#e0e7ff" fill-opacity="0.88" />
+  <circle cx="624" cy="86" r="44" fill="#818cf8" fill-opacity="0.14" />
+
+  <!-- Horizon hills -->
+  <path d="M0 296 Q 160 250, 320 282 T 800 264 L 800 312 L 0 312 Z" fill="#0d142c" />
+
+  <!-- Architectural Villa Structure -->
+  <!-- Lower concrete terrace -->
+  <rect x="116" y="290" width="568" height="22" fill="#1e293b" />
+  <rect x="116" y="290" width="568" height="3" fill="#64748b" fill-opacity="0.55" />
+
+  <!-- Ground floor volume -->
+  <rect x="148" y="206" width="504" height="86" fill="#0f172a" stroke="#475569" stroke-opacity="0.45" />
+  <!-- Warm floor-to-ceiling glass facades -->
+  <rect x="172" y="218" width="136" height="72" fill="url(#warmGlass)" />
+  <rect x="330" y="218" width="192" height="72" fill="url(#warmGlass)" />
+  <rect x="544" y="218" width="84" height="72" fill="#1e293b" />
+  <!-- Vertical window mullions -->
+  <g stroke="#0f172a" stroke-width="3">
+    <line x1="217" y1="218" x2="217" y2="290" />
+    <line x1="262" y1="218" x2="262" y2="290" />
+    <line x1="394" y1="218" x2="394" y2="290" />
+    <line x1="458" y1="218" x2="458" y2="290" />
+  </g>
+
+  <!-- Cantilevered Upper Floor Slab -->
+  <rect x="118" y="192" width="552" height="16" fill="#cbd5e1" fill-opacity="0.88" />
+  <rect x="118" y="204" width="552" height="4" fill="#64748b" />
+
+  <!-- Upper floor volume -->
+  <rect x="208" y="114" width="388" height="78" fill="#131c31" stroke="#475569" stroke-opacity="0.45" />
+  <!-- Upper warm glass -->
+  <rect x="234" y="128" width="212" height="62" fill="url(#warmGlass)" />
+  <rect x="468" y="128" width="98" height="62" fill="#1e293b" />
+  <g stroke="#131c31" stroke-width="3">
+    <line x1="305" y1="128" x2="305" y2="190" />
+    <line x1="376" y1="128" x2="376" y2="190" />
+  </g>
+
+  <!-- Upper cantilevered roof slab -->
+  <rect x="180" y="100" width="450" height="14" fill="#e2e8f0" fill-opacity="0.9" />
+  <rect x="180" y="111" width="450" height="3" fill="#64748b" />
+
+  <!-- Warm ceiling recessed downlights -->
+  <g fill="#fef08a">
+    <circle cx="195" cy="211" r="2.5" />
+    <circle cx="275" cy="211" r="2.5" />
+    <circle cx="385" cy="211" r="2.5" />
+    <circle cx="485" cy="211" r="2.5" />
+    <circle cx="585" cy="211" r="2.5" />
+  </g>
+
+  <!-- Stylized Dark Palms / Greenery -->
+  <g fill="#091522">
+    <ellipse cx="96" cy="272" rx="34" ry="42" />
+    <ellipse cx="708" cy="264" rx="40" ry="48" />
+    <ellipse cx="64" cy="296" rx="28" ry="26" />
+    <ellipse cx="746" cy="294" rx="26" ry="26" />
+  </g>
+
+  <!-- Infinity Pool Foreground -->
+  <rect y="312" width="800" height="138" fill="url(#poolWater)" />
+  <line x1="0" y1="312" x2="800" y2="312" stroke="#60a5fa" stroke-opacity="0.38" stroke-width="1.5" />
+
+  <!-- Golden Interior Reflections in Pool -->
+  <rect x="172" y="314" width="136" height="86" fill="url(#warmReflect)" />
+  <rect x="330" y="314" width="192" height="96" fill="url(#warmReflect)" />
+  <rect x="234" y="330" width="212" height="58" fill="url(#warmReflect)" opacity="0.45" />
+
+  <!-- Water shimmer lines -->
+  <g stroke="#bae6fd" stroke-opacity="0.16" stroke-width="1.2" stroke-linecap="round">
+    <line x1="120" y1="342" x2="210" y2="342" />
+    <line x1="360" y1="358" x2="490" y2="358" />
+    <line x1="560" y1="344" x2="660" y2="344" />
+    <line x1="200" y1="392" x2="340" y2="392" />
+    <line x1="460" y1="406" x2="590" y2="406" />
+  </g>
+
+  <!-- Subtle 3D Walkthrough UI Badge -->
+  <g>
+    <rect x="52" y="48" width="132" height="34" rx="17" fill="#0d152e" fill-opacity="0.78" stroke="#818cf8" stroke-opacity="0.4" />
+    <polygon points="73,60 81,65 73,70" fill="#a5b4fc" />
+    <text x="90" y="69" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">3D TOUR UI</text>
+  </g>
+</svg>

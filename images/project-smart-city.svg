@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050918" />
+      <stop offset="55%" stop-color="#0c1733" />
+      <stop offset="100%" stop-color="#14183b" />
+    </linearGradient>
+    <radialGradient id="cityGlow" cx="0.52" cy="0.56" r="0.48">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28" />
+      <stop offset="50%" stop-color="#6366f1" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#050918" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="towerA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#1e293b" stop-opacity="0.92" />
+    </linearGradient>
+    <linearGradient id="towerB" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#17203d" stop-opacity="0.95" />
+    </linearGradient>
+    <linearGradient id="ecoBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+    <pattern id="gridCity" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#94a3b8" stroke-opacity="0.05" />
+    </pattern>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#sky)" />
+  <rect width="800" height="450" fill="url(#gridCity)" />
+  <rect width="800" height="450" fill="url(#cityGlow)" />
+
+  <!-- Subtle stars / orbital dots -->
+  <circle cx="110" cy="68" r="1.6" fill="#94a3b8" fill-opacity="0.55" />
+  <circle cx="240" cy="48" r="1.2" fill="#94a3b8" fill-opacity="0.4" />
+  <circle cx="495" cy="60" r="1.8" fill="#818cf8" fill-opacity="0.55" />
+  <circle cx="675" cy="84" r="1.4" fill="#38bdf8" fill-opacity="0.5" />
+  <circle cx="725" cy="52" r="1.2" fill="#94a3b8" fill-opacity="0.4" />
+
+  <!-- Horizon Platform / Smart Grid -->
+  <ellipse cx="400" cy="366" rx="340" ry="44" fill="#0f1b38" fill-opacity="0.7" stroke="#38bdf8" stroke-opacity="0.22" />
+  <ellipse cx="400" cy="366" rx="250" ry="26" fill="none" stroke="#6366f1" stroke-opacity="0.22" stroke-dasharray="6 6" />
+
+  <!-- Energy Flow Arcs connecting buildings -->
+  <path d="M180 280 Q 290 120, 410 155" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.6" stroke-dasharray="5 4" fill="none" />
+  <path d="M410 155 Q 535 110, 625 250" stroke="#818cf8" stroke-opacity="0.55" stroke-width="1.6" stroke-dasharray="5 4" fill="none" />
+  <path d="M270 300 Q 400 215, 540 280" stroke="#34d399" stroke-opacity="0.45" stroke-width="1.5" fill="none" />
+
+  <!-- Wind Turbines (left) -->
+  <g stroke="#cbd5e1" stroke-opacity="0.65" stroke-width="2" stroke-linecap="round">
+    <line x1="138" y1="348" x2="138" y2="262" />
+    <line x1="138" y1="262" x2="112" y2="246" />
+    <line x1="138" y1="262" x2="162" y2="248" />
+    <line x1="138" y1="262" x2="138" y2="292" />
+  </g>
+  <circle cx="138" cy="262" r="3.5" fill="#22d3ee" />
+
+  <!-- Skyline Buildings -->
+  <rect x="176" y="256" width="58" height="106" rx="6" fill="url(#towerA)" stroke="#38bdf8" stroke-opacity="0.3" />
+  <rect x="248" y="206" width="66" height="158" rx="6" fill="url(#towerB)" stroke="#818cf8" stroke-opacity="0.32" />
+  <rect x="330" y="148" width="84" height="218" rx="8" fill="url(#towerA)" stroke="#38bdf8" stroke-opacity="0.42" />
+  <rect x="432" y="182" width="70" height="184" rx="7" fill="url(#towerB)" stroke="#818cf8" stroke-opacity="0.35" />
+  <rect x="518" y="232" width="62" height="132" rx="6" fill="url(#towerA)" stroke="#22d3ee" stroke-opacity="0.3" />
+  <rect x="596" y="274" width="52" height="90" rx="6" fill="url(#towerB)" stroke="#818cf8" stroke-opacity="0.28" />
+
+  <!-- Solar rooftop glow lines -->
+  <line x1="338" y1="154" x2="406" y2="154" stroke="#67e8f9" stroke-width="3" stroke-linecap="round" />
+  <line x1="256" y1="212" x2="306" y2="212" stroke="#a5b4fc" stroke-width="2.5" stroke-linecap="round" />
+  <line x1="440" y1="188" x2="494" y2="188" stroke="#a5b4fc" stroke-width="2.5" stroke-linecap="round" />
+  <line x1="526" y1="238" x2="572" y2="238" stroke="#34d399" stroke-width="2.5" stroke-linecap="round" />
+
+  <!-- Building window lights -->
+  <g fill="#bae6fd" fill-opacity="0.45">
+    <rect x="346" y="176" width="12" height="6" rx="2" />
+    <rect x="366" y="176" width="12" height="6" rx="2" />
+    <rect x="386" y="176" width="12" height="6" rx="2" />
+    <rect x="346" y="196" width="12" height="6" rx="2" />
+    <rect x="366" y="196" width="12" height="6" rx="2" />
+    <rect x="386" y="196" width="12" height="6" rx="2" />
+    <rect x="346" y="216" width="12" height="6" rx="2" />
+    <rect x="386" y="216" width="12" height="6" rx="2" />
+    <rect x="262" y="228" width="10" height="5" rx="2" />
+    <rect x="280" y="228" width="10" height="5" rx="2" />
+    <rect x="262" y="246" width="10" height="5" rx="2" />
+    <rect x="294" y="246" width="10" height="5" rx="2" />
+    <rect x="448" y="208" width="12" height="5" rx="2" />
+    <rect x="472" y="208" width="12" height="5" rx="2" />
+    <rect x="448" y="228" width="12" height="5" rx="2" />
+    <rect x="472" y="228" width="12" height="5" rx="2" />
+    <rect x="190" y="278" width="10" height="5" rx="2" />
+    <rect x="208" y="278" width="10" height="5" rx="2" />
+    <rect x="534" y="256" width="10" height="5" rx="2" />
+    <rect x="554" y="256" width="10" height="5" rx="2" />
+  </g>
+
+  <!-- Green Park Trees at Base -->
+  <g fill="#10b981" fill-opacity="0.72">
+    <circle cx="238" cy="356" r="10" />
+    <circle cx="322" cy="358" r="9" />
+    <circle cx="422" cy="358" r="11" />
+    <circle cx="510" cy="356" r="9" />
+    <circle cx="662" cy="354" r="10" />
+  </g>
+
+  <!-- Floating Glass Metric Cards -->
+  <g>
+    <rect x="52" y="64" width="176" height="72" rx="12" fill="#0d152e" fill-opacity="0.86" stroke="#38bdf8" stroke-opacity="0.32" />
+    <text x="70" y="88" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="9.5" letter-spacing="0.6">ENERGY GRID</text>
+    <rect x="70" y="102" width="140" height="7" rx="3.5" fill="#1e293b" />
+    <rect x="70" y="102" width="108" height="7" rx="3.5" fill="url(#ecoBar)" />
+    <circle cx="196" cy="84" r="4" fill="#34d399" />
+  </g>
+
+  <g>
+    <rect x="562" y="72" width="186" height="82" rx="12" fill="#0d152e" fill-opacity="0.86" stroke="#818cf8" stroke-opacity="0.34" />
+    <text x="580" y="96" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="9.5" letter-spacing="0.6">WATSONX + LANGCHAIN</text>
+    <rect x="580" y="110" width="142" height="6" rx="3" fill="#334155" />
+    <rect x="580" y="124" width="110" height="6" rx="3" fill="#6366f1" fill-opacity="0.65" />
+    <rect x="580" y="138" width="84" height="6" rx="3" fill="#22d3ee" fill-opacity="0.6" />
+  </g>
+
+  <!-- Network Nodes -->
+  <circle cx="410" cy="155" r="5" fill="#22d3ee" />
+  <circle cx="410" cy="155" r="10" stroke="#22d3ee" stroke-opacity="0.45" fill="none" />
+  <circle cx="180" cy="280" r="4" fill="#38bdf8" />
+  <circle cx="625" cy="250" r="4" fill="#818cf8" />
+</svg>

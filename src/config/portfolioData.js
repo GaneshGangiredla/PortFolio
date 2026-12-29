@@ -6,7 +6,7 @@
  *
  * To add your real profile photo:
  * 1. Place your image at `public/images/profile.jpg` (square or portrait works best).
- * 2. Set `profileImage: '/images/profile.jpg'` below.
+ * 2. Set `profileImage: 'images/profile.jpg'` below.
  *
  * To replace your resume PDF:
  * 1. Place your PDF at `public/Ganesh_Gangiredla_Resume.pdf` (or update `resumeUrl`).
@@ -29,10 +29,10 @@ export const portfolioData = {
     phone: '+91 6309174917',
     phoneHref: 'tel:+916309174917',
     // Leave empty string "" to show the styled developer placeholder card.
-    // Set to '/images/profile.jpg' after placing your photo in public/images/profile.jpg.
-    profileImage: '/images/profile.jpg',
+    // Set to 'images/profile.jpg' after placing your photo in public/images/profile.jpg.
+    profileImage: 'images/profile.jpg',
     profileImageAlt: 'Ganesh Gangiredla — Full-Stack Java Developer',
-    resumeUrl: '/Ganesh_Gangiredla_Resume.pdf',
+    resumeUrl: 'Ganesh_Gangiredla_Resume.pdf',
     resumeFileName: 'Ganesh_Gangiredla_Resume.pdf',
     availabilityBadge: 'Open to full-time software engineering roles',
     tagline:
@@ -228,7 +228,7 @@ export const portfolioData = {
         description:
           'Developed an end-to-end CNN-based deep learning application for plant disease detection, achieving 87% accuracy through optimized preprocessing and hyperparameter tuning.',
         technologies: ['Python', 'CNN', 'Deep Learning', 'Flask/Django'],
-        image: '/images/project-plant-disease.svg',
+        image: 'images/project-plant-disease.svg',
         imageAlt: 'Botanical leaf scanned by a convolutional neural network overlay',
         githubUrl: 'https://github.com/GaneshGangiredla/PlantLeafDiseasePrediction',
         // Only add a liveUrl when an actual deployment exists.
@@ -247,7 +247,7 @@ export const portfolioData = {
         description:
           'Developed an AI-powered web application supporting urban sustainability goals, including waste management and energy optimization, with an interactive citizen-focused interface.',
         technologies: ['IBM Watsonx Granite LLM', 'LangChain', 'Streamlit'],
-        image: '/images/project-smart-city.svg',
+        image: 'images/project-smart-city.svg',
         imageAlt: 'Isometric sustainable smart city illuminated with glowing blue and violet data connections',
         githubUrl: 'https://github.com/GaneshGangiredla/smart-city-assistant',
         liveUrl: null,
@@ -265,7 +265,7 @@ export const portfolioData = {
         description:
           'Developed a modern luxury villa web application featuring HD image galleries and 3D walkthroughs with a modular and scalable structure.',
         technologies: ['HTML', 'CSS', 'JavaScript'],
-        image: '/images/project-luxury-villas.svg',
+        image: 'images/project-luxury-villas.svg',
         imageAlt: 'Modern minimalist luxury villa at dusk reflecting in an infinity pool',
         githubUrl: null, // No repository URL was provided; button stays hidden cleanly.
         liveUrl: null,
